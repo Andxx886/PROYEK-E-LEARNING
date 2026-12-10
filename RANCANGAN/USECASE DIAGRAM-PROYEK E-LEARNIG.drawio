@@ -1,0 +1,444 @@
+<mxfile host="Electron" pages="2">
+  <diagram name="Page-1" id="L_AR1MsV3h1vPTc4Rrbv">
+    <mxGraphModel dx="1518" dy="945" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <UserObject label="" mermaidData="{&#xa;  &quot;data&quot;: &quot;flowchart LR\n    subgraph Actors[\&quot;Aktor\&quot;]\n        Admin([Admin])\n        Dosen([Dosen])\n        Mahasiswa([Mahasiswa])\n    end\n\n    subgraph System[\&quot;SISTEM E-LEARNING\&quot;]\n        UC1([Mengelola Data Pengguna])\n        UC2([Mengelola Mata Pelajaran])\n        UC3([Mengelola Kelas])\n        UC4([Login])\n        UC5([Logout])\n        UC6([Mengunggah Materi])\n        UC7([Melihat Materi])\n        UC8([Memberikan Tugas])\n        UC9([Mengumpulkan Tugas])\n        UC10([Melihat Nilai])\n        UC11([Mengelola Kuis])\n        UC12([Mengerjakan Kuis])\n        UC13([Mengelola Ujian])\n        UC14([Mengerjakan Ujian])\n        UC15([Membuat Pengumuman])\n        UC16([Melihat Pengumuman])\n        UC17([Berpartisipasi dalam Diskusi])\n    end\n\n    Admin --- UC1\n    Admin --- UC2\n    Admin --- UC3\n\n    Dosen --- UC4\n    Dosen --- UC6\n    Dosen --- UC8\n    Dosen --- UC11\n    Dosen --- UC13\n    Dosen --- UC15\n    Dosen --- UC17\n    Dosen --- UC5\n\n    Mahasiswa --- UC4\n    Mahasiswa --- UC7\n    Mahasiswa --- UC9\n    Mahasiswa --- UC10\n    Mahasiswa --- UC12\n    Mahasiswa --- UC14\n    Mahasiswa --- UC16\n    Mahasiswa --- UC17\n    Mahasiswa --- UC5&quot;,&#xa;  &quot;config&quot;: null,&#xa;  &quot;version&quot;: &quot;12&quot;&#xa;}" id="zp3-PnsA5Tr-y65ITwq7-244">
+          <mxCell connectable="0" parent="1" style="group;transparentBounds=1;editIcon=1;lockedGroup=0;groupPadding=10;" vertex="1">
+            <mxGeometry as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="SISTEM E-LEARNING" mermaidId="n:System" mermaidBaseStyle="html=1;whiteSpace=nowrap;strokeWidth=1;verticalAlign=top;fillColor=#F0FDFA;strokeColor=#2DD4BF;fontColor=#000000;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="SISTEM E-LEARNING" id="zp3-PnsA5Tr-y65ITwq7-245">
+          <mxCell parent="zp3-PnsA5Tr-y65ITwq7-244" style="html=1;whiteSpace=nowrap;strokeWidth=1;verticalAlign=top;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1">
+            <mxGeometry height="1769" width="451" x="649" y="30" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Mengelola Data Pengguna" mermaidId="n:UC1" mermaidBaseStyle="html=1;rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="Mengelola Data Pengguna" id="zp3-PnsA5Tr-y65ITwq7-246">
+          <mxCell parent="zp3-PnsA5Tr-y65ITwq7-245" style="html=1;rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;labelWidth=120;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1">
+            <mxGeometry height="67" width="227.49557522123894" x="191.57522123893804" y="260" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Mengelola Mata Pelajaran" mermaidId="n:UC2" mermaidBaseStyle="html=1;rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="Mengelola Mata Pelajaran" id="zp3-PnsA5Tr-y65ITwq7-247">
+          <mxCell parent="zp3-PnsA5Tr-y65ITwq7-245" style="html=1;rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;labelWidth=120;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1">
+            <mxGeometry height="67" width="227.49557522123894" x="191.57522123893804" y="143" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Mengelola Kelas" mermaidId="n:UC3" mermaidBaseStyle="html=1;rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="Mengelola Kelas" id="zp3-PnsA5Tr-y65ITwq7-248">
+          <mxCell parent="zp3-PnsA5Tr-y65ITwq7-245" style="html=1;rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1">
+            <mxGeometry height="45" width="227.49557522123894" x="191.57522123893804" y="48" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Login" mermaidId="n:UC4" mermaidBaseStyle="html=1;rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="Login" id="zp3-PnsA5Tr-y65ITwq7-249">
+          <mxCell parent="zp3-PnsA5Tr-y65ITwq7-245" style="html=1;rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1">
+            <mxGeometry height="45" width="227.49557522123894" x="191.57522123893804" y="800" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Logout" mermaidId="n:UC5" mermaidBaseStyle="html=1;rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="Logout" id="zp3-PnsA5Tr-y65ITwq7-250">
+          <mxCell parent="zp3-PnsA5Tr-y65ITwq7-245" style="html=1;rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1">
+            <mxGeometry height="45" width="227.49557522123894" x="191.57522123893804" y="1086" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Mengunggah Materi" mermaidId="n:UC6" mermaidBaseStyle="html=1;rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="Mengunggah Materi" id="zp3-PnsA5Tr-y65ITwq7-251">
+          <mxCell parent="zp3-PnsA5Tr-y65ITwq7-245" style="html=1;rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1">
+            <mxGeometry height="45" width="227.49557522123894" x="191.57522123893804" y="705" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Melihat Materi" mermaidId="n:UC7" mermaidBaseStyle="html=1;rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="Melihat Materi" id="zp3-PnsA5Tr-y65ITwq7-252">
+          <mxCell parent="zp3-PnsA5Tr-y65ITwq7-245" style="html=1;rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1">
+            <mxGeometry height="45" width="227.49557522123894" x="191.57522123893804" y="1604" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Memberikan Tugas" mermaidId="n:UC8" mermaidBaseStyle="html=1;rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="Memberikan Tugas" id="zp3-PnsA5Tr-y65ITwq7-253">
+          <mxCell parent="zp3-PnsA5Tr-y65ITwq7-245" style="html=1;rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1">
+            <mxGeometry height="45" width="227.49557522123894" x="191.57522123893804" y="376" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Mengumpulkan Tugas" mermaidId="n:UC9" mermaidBaseStyle="html=1;rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="Mengumpulkan Tugas" id="zp3-PnsA5Tr-y65ITwq7-254">
+          <mxCell parent="zp3-PnsA5Tr-y65ITwq7-245" style="html=1;rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;labelWidth=120;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1">
+            <mxGeometry height="67" width="227.49557522123894" x="191.57522123893804" y="1488" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Melihat Nilai" mermaidId="n:UC10" mermaidBaseStyle="html=1;rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="Melihat Nilai" id="zp3-PnsA5Tr-y65ITwq7-255">
+          <mxCell parent="zp3-PnsA5Tr-y65ITwq7-245" style="html=1;rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1">
+            <mxGeometry height="45" width="227.49557522123894" x="191.57522123893804" y="1393" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Mengelola Kuis" mermaidId="n:UC11" mermaidBaseStyle="html=1;rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="Mengelola Kuis" id="zp3-PnsA5Tr-y65ITwq7-256">
+          <mxCell parent="zp3-PnsA5Tr-y65ITwq7-245" style="html=1;rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1">
+            <mxGeometry height="45" width="227.49557522123894" x="191.57522123893804" y="990" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Mengerjakan Kuis" mermaidId="n:UC12" mermaidBaseStyle="html=1;rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="Mengerjakan Kuis" id="zp3-PnsA5Tr-y65ITwq7-257">
+          <mxCell parent="zp3-PnsA5Tr-y65ITwq7-245" style="html=1;rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1">
+            <mxGeometry height="45" width="227.49557522123894" x="191.57522123893804" y="1700" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Mengelola Ujian" mermaidId="n:UC13" mermaidBaseStyle="html=1;rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="Mengelola Ujian" id="zp3-PnsA5Tr-y65ITwq7-258">
+          <mxCell parent="zp3-PnsA5Tr-y65ITwq7-245" style="html=1;rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1">
+            <mxGeometry height="45" width="227.49557522123894" x="191.57522123893804" y="895" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Mengerjakan Ujian" mermaidId="n:UC14" mermaidBaseStyle="html=1;rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="Mengerjakan Ujian" id="zp3-PnsA5Tr-y65ITwq7-259">
+          <mxCell parent="zp3-PnsA5Tr-y65ITwq7-245" style="html=1;rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1">
+            <mxGeometry height="45" width="227.49557522123894" x="191.57522123893804" y="1297" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Membuat Pengumuman" mermaidId="n:UC15" mermaidBaseStyle="html=1;rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="Membuat Pengumuman" id="zp3-PnsA5Tr-y65ITwq7-260">
+          <mxCell parent="zp3-PnsA5Tr-y65ITwq7-245" style="html=1;rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;labelWidth=120;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1">
+            <mxGeometry height="67" width="227.49557522123894" x="191.57522123893804" y="472" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Melihat Pengumuman" mermaidId="n:UC16" mermaidBaseStyle="html=1;rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="Melihat Pengumuman" id="zp3-PnsA5Tr-y65ITwq7-261">
+          <mxCell parent="zp3-PnsA5Tr-y65ITwq7-245" style="html=1;rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;labelWidth=120;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1">
+            <mxGeometry height="67" width="227.49557522123894" x="191.57522123893804" y="1181" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Berpartisipasi dalam Diskusi" mermaidId="n:UC17" mermaidBaseStyle="html=1;rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="Berpartisipasi dalam Diskusi" id="zp3-PnsA5Tr-y65ITwq7-262">
+          <mxCell parent="zp3-PnsA5Tr-y65ITwq7-245" style="html=1;rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;labelWidth=120;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1">
+            <mxGeometry height="67" width="227.49557522123894" x="191.57522123893804" y="588" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" mermaidId="e:Admin-&gt;UC1#0" mermaidBaseStyle="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=none;jumpStyle=arc;jumpSize=12;strokeColor=#000000;exitX=1;exitY=0.64;entryX=0;entryY=0.49;strokeWidth=2;" mermaidBaseValue="" id="zp3-PnsA5Tr-y65ITwq7-267">
+          <mxCell edge="1" parent="zp3-PnsA5Tr-y65ITwq7-244" style="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=none;jumpStyle=arc;jumpSize=12;strokeColor=#000000;exitX=1;exitY=0.64;entryX=0;entryY=0.49;strokeWidth=2;" target="zp3-PnsA5Tr-y65ITwq7-246">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="379" y="821" />
+                <mxPoint x="439" y="821" />
+                <mxPoint x="439" y="323" />
+                <mxPoint x="639" y="323" />
+              </Array>
+              <mxPoint x="225" y="820.8" as="sourcePoint" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="" mermaidId="e:Admin-&gt;UC2#0" mermaidBaseStyle="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=none;jumpStyle=arc;jumpSize=12;strokeColor=#000000;exitX=1;exitY=0.51;entryX=0;entryY=0.5;strokeWidth=2;" mermaidBaseValue="" id="zp3-PnsA5Tr-y65ITwq7-268">
+          <mxCell edge="1" parent="zp3-PnsA5Tr-y65ITwq7-244" style="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=none;jumpStyle=arc;jumpSize=12;strokeColor=#000000;exitX=1;exitY=0.51;entryX=0;entryY=0.5;strokeWidth=2;" target="zp3-PnsA5Tr-y65ITwq7-247">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="267" y="815" />
+                <mxPoint x="267" y="812" />
+                <mxPoint x="379" y="812" />
+                <mxPoint x="419" y="812" />
+                <mxPoint x="419" y="207" />
+                <mxPoint x="639" y="207" />
+              </Array>
+              <mxPoint x="225" y="814.95" as="sourcePoint" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="" mermaidId="e:Admin-&gt;UC3#0" mermaidBaseStyle="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=none;jumpStyle=arc;jumpSize=12;strokeColor=#000000;exitX=1;exitY=0.38;entryX=0;entryY=0.5;strokeWidth=2;" mermaidBaseValue="" id="zp3-PnsA5Tr-y65ITwq7-269">
+          <mxCell edge="1" parent="zp3-PnsA5Tr-y65ITwq7-244" style="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=none;jumpStyle=arc;jumpSize=12;strokeColor=#000000;exitX=1;exitY=0.38;entryX=0;entryY=0.5;strokeWidth=2;" target="zp3-PnsA5Tr-y65ITwq7-248">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="379" y="809" />
+                <mxPoint x="399" y="809" />
+                <mxPoint x="399" y="101" />
+                <mxPoint x="639" y="101" />
+              </Array>
+              <mxPoint x="225" y="809.0999999999999" as="sourcePoint" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="" mermaidId="e:Dosen-&gt;UC4#0" mermaidBaseStyle="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=none;jumpStyle=arc;jumpSize=12;strokeColor=#000000;exitX=1;exitY=0.35;entryX=0;entryY=0.41;strokeWidth=2;" mermaidBaseValue="" id="zp3-PnsA5Tr-y65ITwq7-270">
+          <mxCell edge="1" parent="zp3-PnsA5Tr-y65ITwq7-244" style="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=none;jumpStyle=arc;jumpSize=12;strokeColor=#000000;exitX=1;exitY=0.35;entryX=0;entryY=0.41;strokeWidth=2;" target="zp3-PnsA5Tr-y65ITwq7-249">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="267" y="904" />
+                <mxPoint x="267" y="873" />
+                <mxPoint x="379" y="873" />
+                <mxPoint x="479" y="873" />
+                <mxPoint x="479" y="633" />
+                <mxPoint x="639" y="633" />
+                <mxPoint x="751" y="633" />
+                <mxPoint x="751" y="848" />
+              </Array>
+              <mxPoint x="225" y="903.75" as="sourcePoint" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="" mermaidId="e:Dosen-&gt;UC6#0" mermaidBaseStyle="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=none;jumpStyle=arc;jumpSize=12;strokeColor=#000000;exitX=1;exitY=0.52;entryX=0;entryY=0.49;strokeWidth=2;" mermaidBaseValue="" id="zp3-PnsA5Tr-y65ITwq7-271">
+          <mxCell edge="1" parent="zp3-PnsA5Tr-y65ITwq7-244" style="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=none;jumpStyle=arc;jumpSize=12;strokeColor=#000000;exitX=1;exitY=0.52;entryX=0;entryY=0.49;strokeWidth=2;" target="zp3-PnsA5Tr-y65ITwq7-251">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="303" y="912" />
+                <mxPoint x="303" y="909" />
+                <mxPoint x="379" y="909" />
+                <mxPoint x="539" y="909" />
+                <mxPoint x="539" y="757" />
+                <mxPoint x="639" y="757" />
+              </Array>
+              <mxPoint x="225" y="911.4000000000001" as="sourcePoint" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="" mermaidId="e:Dosen-&gt;UC8#0" mermaidBaseStyle="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=none;jumpStyle=arc;jumpSize=12;strokeColor=#000000;exitX=1;exitY=0.41;entryX=0;entryY=0.51;strokeWidth=2;" mermaidBaseValue="" id="zp3-PnsA5Tr-y65ITwq7-272">
+          <mxCell edge="1" parent="zp3-PnsA5Tr-y65ITwq7-244" style="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=none;jumpStyle=arc;jumpSize=12;strokeColor=#000000;exitX=1;exitY=0.41;entryX=0;entryY=0.51;strokeWidth=2;" target="zp3-PnsA5Tr-y65ITwq7-253">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="279" y="906" />
+                <mxPoint x="279" y="885" />
+                <mxPoint x="379" y="885" />
+                <mxPoint x="499" y="885" />
+                <mxPoint x="499" y="645" />
+                <mxPoint x="639" y="645" />
+                <mxPoint x="703" y="645" />
+                <mxPoint x="703" y="429" />
+              </Array>
+              <mxPoint x="225" y="906.45" as="sourcePoint" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="" mermaidId="e:Dosen-&gt;UC11#0" mermaidBaseStyle="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=none;jumpStyle=arc;jumpSize=12;strokeColor=#000000;exitX=1;exitY=0.7;entryX=0;entryY=0.51;strokeWidth=2;" mermaidBaseValue="" id="zp3-PnsA5Tr-y65ITwq7-273">
+          <mxCell edge="1" parent="zp3-PnsA5Tr-y65ITwq7-244" style="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=none;jumpStyle=arc;jumpSize=12;strokeColor=#000000;exitX=1;exitY=0.7;entryX=0;entryY=0.51;strokeWidth=2;" target="zp3-PnsA5Tr-y65ITwq7-256">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="255" y="919" />
+                <mxPoint x="255" y="945" />
+                <mxPoint x="379" y="945" />
+                <mxPoint x="599" y="945" />
+                <mxPoint x="599" y="896" />
+                <mxPoint x="639" y="896" />
+                <mxPoint x="715" y="896" />
+                <mxPoint x="715" y="1043" />
+              </Array>
+              <mxPoint x="225" y="919.5" as="sourcePoint" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="" mermaidId="e:Dosen-&gt;UC13#0" mermaidBaseStyle="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=none;jumpStyle=arc;jumpSize=12;strokeColor=#000000;exitX=1;exitY=0.58;entryX=0;entryY=0.5;strokeWidth=2;" mermaidBaseValue="" id="zp3-PnsA5Tr-y65ITwq7-274">
+          <mxCell edge="1" parent="zp3-PnsA5Tr-y65ITwq7-244" style="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=none;jumpStyle=arc;jumpSize=12;strokeColor=#000000;exitX=1;exitY=0.58;entryX=0;entryY=0.5;strokeWidth=2;" target="zp3-PnsA5Tr-y65ITwq7-258">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="279" y="914" />
+                <mxPoint x="279" y="921" />
+                <mxPoint x="379" y="921" />
+                <mxPoint x="559" y="921" />
+                <mxPoint x="559" y="785" />
+                <mxPoint x="639" y="785" />
+                <mxPoint x="727" y="785" />
+                <mxPoint x="727" y="948" />
+              </Array>
+              <mxPoint x="225" y="914.1000000000001" as="sourcePoint" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="" mermaidId="e:Dosen-&gt;UC15#0" mermaidBaseStyle="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=none;jumpStyle=arc;jumpSize=12;strokeColor=#000000;exitX=1;exitY=0.47;entryX=0;entryY=0.49;strokeWidth=2;" mermaidBaseValue="" id="zp3-PnsA5Tr-y65ITwq7-275">
+          <mxCell edge="1" parent="zp3-PnsA5Tr-y65ITwq7-244" style="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=none;jumpStyle=arc;jumpSize=12;strokeColor=#000000;exitX=1;exitY=0.47;entryX=0;entryY=0.49;strokeWidth=2;" target="zp3-PnsA5Tr-y65ITwq7-260">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="291" y="909" />
+                <mxPoint x="291" y="897" />
+                <mxPoint x="379" y="897" />
+                <mxPoint x="519" y="897" />
+                <mxPoint x="519" y="704" />
+                <mxPoint x="639" y="704" />
+                <mxPoint x="715" y="704" />
+                <mxPoint x="715" y="535" />
+              </Array>
+              <mxPoint x="225" y="909.1500000000001" as="sourcePoint" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="" mermaidId="e:Dosen-&gt;UC17#0" mermaidBaseStyle="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=none;jumpStyle=arc;jumpSize=12;strokeColor=#000000;exitX=1;exitY=0.29;entryX=0;entryY=0.38;strokeWidth=2;" mermaidBaseValue="" id="zp3-PnsA5Tr-y65ITwq7-276">
+          <mxCell edge="1" parent="zp3-PnsA5Tr-y65ITwq7-244" style="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=none;jumpStyle=arc;jumpSize=12;strokeColor=#000000;exitX=1;exitY=0.29;entryX=0;entryY=0.38;strokeWidth=2;" target="zp3-PnsA5Tr-y65ITwq7-262">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="255" y="901" />
+                <mxPoint x="255" y="861" />
+                <mxPoint x="379" y="861" />
+                <mxPoint x="459" y="861" />
+                <mxPoint x="459" y="524" />
+                <mxPoint x="639" y="524" />
+                <mxPoint x="763" y="524" />
+                <mxPoint x="763" y="644" />
+              </Array>
+              <mxPoint x="225" y="901.05" as="sourcePoint" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="" mermaidId="e:Dosen-&gt;UC5#0" mermaidBaseStyle="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=none;jumpStyle=arc;jumpSize=12;strokeColor=#000000;exitX=1;exitY=0.64;entryX=0;entryY=0.4;strokeWidth=2;" mermaidBaseValue="" id="zp3-PnsA5Tr-y65ITwq7-277">
+          <mxCell edge="1" parent="zp3-PnsA5Tr-y65ITwq7-244" style="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=none;jumpStyle=arc;jumpSize=12;strokeColor=#000000;exitX=1;exitY=0.64;entryX=0;entryY=0.4;strokeWidth=2;" target="zp3-PnsA5Tr-y65ITwq7-250">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="267" y="917" />
+                <mxPoint x="267" y="933" />
+                <mxPoint x="379" y="933" />
+                <mxPoint x="579" y="933" />
+                <mxPoint x="579" y="884" />
+                <mxPoint x="639" y="884" />
+                <mxPoint x="703" y="884" />
+                <mxPoint x="703" y="1134" />
+              </Array>
+              <mxPoint x="225" y="916.8" as="sourcePoint" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="" mermaidId="e:Mahasiswa-&gt;UC4#0" mermaidBaseStyle="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=none;jumpStyle=arc;jumpSize=12;strokeColor=#000000;exitX=1;exitY=0.35;entryX=0;entryY=0.58;strokeWidth=2;" mermaidBaseValue="" id="zp3-PnsA5Tr-y65ITwq7-278">
+          <mxCell edge="1" parent="zp3-PnsA5Tr-y65ITwq7-244" style="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=none;jumpStyle=arc;jumpSize=12;strokeColor=#000000;exitX=1;exitY=0.35;entryX=0;entryY=0.58;strokeWidth=2;" target="zp3-PnsA5Tr-y65ITwq7-249">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="267" y="1005" />
+                <mxPoint x="267" y="969" />
+                <mxPoint x="379" y="969" />
+                <mxPoint x="539" y="969" />
+                <mxPoint x="539" y="1013" />
+                <mxPoint x="639" y="1013" />
+                <mxPoint x="751" y="1013" />
+                <mxPoint x="751" y="856" />
+              </Array>
+              <mxPoint x="225" y="1004.75" as="sourcePoint" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="" mermaidId="e:Mahasiswa-&gt;UC7#0" mermaidBaseStyle="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=none;jumpStyle=arc;jumpSize=12;strokeColor=#000000;exitX=1;exitY=0.66;entryX=0;entryY=0.51;strokeWidth=2;" mermaidBaseValue="" id="zp3-PnsA5Tr-y65ITwq7-279">
+          <mxCell edge="1" parent="zp3-PnsA5Tr-y65ITwq7-244" style="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=none;jumpStyle=arc;jumpSize=12;strokeColor=#000000;exitX=1;exitY=0.66;entryX=0;entryY=0.51;strokeWidth=2;" target="zp3-PnsA5Tr-y65ITwq7-252">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="267" y="1019" />
+                <mxPoint x="267" y="1041" />
+                <mxPoint x="379" y="1041" />
+                <mxPoint x="419" y="1041" />
+                <mxPoint x="419" y="1657" />
+                <mxPoint x="639" y="1657" />
+              </Array>
+              <mxPoint x="225" y="1018.6999999999998" as="sourcePoint" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="" mermaidId="e:Mahasiswa-&gt;UC9#0" mermaidBaseStyle="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=none;jumpStyle=arc;jumpSize=12;strokeColor=#000000;exitX=1;exitY=0.61;entryX=0;entryY=0.49;strokeWidth=2;" mermaidBaseValue="" id="zp3-PnsA5Tr-y65ITwq7-280">
+          <mxCell edge="1" parent="zp3-PnsA5Tr-y65ITwq7-244" style="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=none;jumpStyle=arc;jumpSize=12;strokeColor=#000000;exitX=1;exitY=0.61;entryX=0;entryY=0.49;strokeWidth=2;" target="zp3-PnsA5Tr-y65ITwq7-254">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="279" y="1016" />
+                <mxPoint x="279" y="1029" />
+                <mxPoint x="379" y="1029" />
+                <mxPoint x="439" y="1029" />
+                <mxPoint x="439" y="1551" />
+                <mxPoint x="639" y="1551" />
+              </Array>
+              <mxPoint x="225" y="1016.4499999999998" as="sourcePoint" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="" mermaidId="e:Mahasiswa-&gt;UC10#0" mermaidBaseStyle="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=none;jumpStyle=arc;jumpSize=12;strokeColor=#000000;exitX=1;exitY=0.51;entryX=0;entryY=0.49;strokeWidth=2;" mermaidBaseValue="" id="zp3-PnsA5Tr-y65ITwq7-281">
+          <mxCell edge="1" parent="zp3-PnsA5Tr-y65ITwq7-244" style="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=none;jumpStyle=arc;jumpSize=12;strokeColor=#000000;exitX=1;exitY=0.51;entryX=0;entryY=0.49;strokeWidth=2;" target="zp3-PnsA5Tr-y65ITwq7-255">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="303" y="1012" />
+                <mxPoint x="303" y="1005" />
+                <mxPoint x="379" y="1005" />
+                <mxPoint x="479" y="1005" />
+                <mxPoint x="479" y="1288" />
+                <mxPoint x="639" y="1288" />
+                <mxPoint x="703" y="1288" />
+                <mxPoint x="703" y="1445" />
+              </Array>
+              <mxPoint x="225" y="1011.9499999999998" as="sourcePoint" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="" mermaidId="e:Mahasiswa-&gt;UC12#0" mermaidBaseStyle="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=none;jumpStyle=arc;jumpSize=12;strokeColor=#000000;exitX=1;exitY=0.72;entryX=0;entryY=0.49;strokeWidth=2;" mermaidBaseValue="" id="zp3-PnsA5Tr-y65ITwq7-282">
+          <mxCell edge="1" parent="zp3-PnsA5Tr-y65ITwq7-244" style="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=none;jumpStyle=arc;jumpSize=12;strokeColor=#000000;exitX=1;exitY=0.72;entryX=0;entryY=0.49;strokeWidth=2;" target="zp3-PnsA5Tr-y65ITwq7-257">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="255" y="1021" />
+                <mxPoint x="255" y="1053" />
+                <mxPoint x="379" y="1053" />
+                <mxPoint x="399" y="1053" />
+                <mxPoint x="399" y="1752" />
+                <mxPoint x="639" y="1752" />
+              </Array>
+              <mxPoint x="225" y="1021.4000000000001" as="sourcePoint" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="" mermaidId="e:Mahasiswa-&gt;UC14#0" mermaidBaseStyle="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=none;jumpStyle=arc;jumpSize=12;strokeColor=#000000;exitX=1;exitY=0.45;entryX=0;entryY=0.51;strokeWidth=2;" mermaidBaseValue="" id="zp3-PnsA5Tr-y65ITwq7-283">
+          <mxCell edge="1" parent="zp3-PnsA5Tr-y65ITwq7-244" style="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=none;jumpStyle=arc;jumpSize=12;strokeColor=#000000;exitX=1;exitY=0.45;entryX=0;entryY=0.51;strokeWidth=2;" target="zp3-PnsA5Tr-y65ITwq7-259">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="291" y="1009" />
+                <mxPoint x="291" y="993" />
+                <mxPoint x="379" y="993" />
+                <mxPoint x="499" y="993" />
+                <mxPoint x="499" y="1234" />
+                <mxPoint x="639" y="1234" />
+                <mxPoint x="715" y="1234" />
+                <mxPoint x="715" y="1350" />
+              </Array>
+              <mxPoint x="225" y="1009.25" as="sourcePoint" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="" mermaidId="e:Mahasiswa-&gt;UC16#0" mermaidBaseStyle="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=none;jumpStyle=arc;jumpSize=12;strokeColor=#000000;exitX=1;exitY=0.4;entryX=0;entryY=0.49;strokeWidth=2;" mermaidBaseValue="" id="zp3-PnsA5Tr-y65ITwq7-284">
+          <mxCell edge="1" parent="zp3-PnsA5Tr-y65ITwq7-244" style="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=none;jumpStyle=arc;jumpSize=12;strokeColor=#000000;exitX=1;exitY=0.4;entryX=0;entryY=0.49;strokeWidth=2;" target="zp3-PnsA5Tr-y65ITwq7-261">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="279" y="1007" />
+                <mxPoint x="279" y="981" />
+                <mxPoint x="379" y="981" />
+                <mxPoint x="519" y="981" />
+                <mxPoint x="519" y="1175" />
+                <mxPoint x="639" y="1175" />
+                <mxPoint x="739" y="1175" />
+                <mxPoint x="739" y="1244" />
+              </Array>
+              <mxPoint x="225" y="1007" as="sourcePoint" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="" mermaidId="e:Mahasiswa-&gt;UC17#0" mermaidBaseStyle="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=none;jumpStyle=arc;jumpSize=12;strokeColor=#000000;exitX=1;exitY=0.29;entryX=0;entryY=0.61;strokeWidth=2;" mermaidBaseValue="" id="zp3-PnsA5Tr-y65ITwq7-285">
+          <mxCell edge="1" parent="zp3-PnsA5Tr-y65ITwq7-244" style="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=none;jumpStyle=arc;jumpSize=12;strokeColor=#000000;exitX=1;exitY=0.29;entryX=0;entryY=0.61;strokeWidth=2;" target="zp3-PnsA5Tr-y65ITwq7-262">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="255" y="1002" />
+                <mxPoint x="255" y="957" />
+                <mxPoint x="379" y="957" />
+                <mxPoint x="619" y="957" />
+                <mxPoint x="619" y="908" />
+                <mxPoint x="639" y="908" />
+                <mxPoint x="739" y="908" />
+                <mxPoint x="739" y="659" />
+              </Array>
+              <mxPoint x="225" y="1002.0500000000002" as="sourcePoint" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="" mermaidId="e:Mahasiswa-&gt;UC5#0" mermaidBaseStyle="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=none;jumpStyle=arc;jumpSize=12;strokeColor=#000000;exitX=1;exitY=0.56;entryX=0;entryY=0.58;strokeWidth=2;" mermaidBaseValue="" id="zp3-PnsA5Tr-y65ITwq7-286">
+          <mxCell edge="1" parent="zp3-PnsA5Tr-y65ITwq7-244" style="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=none;jumpStyle=arc;jumpSize=12;strokeColor=#000000;exitX=1;exitY=0.56;entryX=0;entryY=0.58;strokeWidth=2;" target="zp3-PnsA5Tr-y65ITwq7-250">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="315" y="1014" />
+                <mxPoint x="315" y="1017" />
+                <mxPoint x="379" y="1017" />
+                <mxPoint x="459" y="1017" />
+                <mxPoint x="459" y="1300" />
+                <mxPoint x="639" y="1300" />
+                <mxPoint x="727" y="1300" />
+                <mxPoint x="727" y="1142" />
+              </Array>
+              <mxPoint x="225" y="1014.1999999999998" as="sourcePoint" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="zp3-PnsA5Tr-y65ITwq7-289" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;" value="MAHASISWA&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="30" x="170" y="980" as="geometry" />
+        </mxCell>
+        <mxCell id="zp3-PnsA5Tr-y65ITwq7-290" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;" value="DOSEN&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="30" x="170" y="866" as="geometry" />
+        </mxCell>
+        <mxCell id="zp3-PnsA5Tr-y65ITwq7-291" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;" value="ADMIN&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="30" x="170" y="780" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="bjNGFUoQGJbs5Q8p2VdX" name="Page-2">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
